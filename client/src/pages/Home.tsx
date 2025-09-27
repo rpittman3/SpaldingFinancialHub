@@ -1,7 +1,6 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import heroImage from "@assets/stock_images/business_meeting_off_77003f84.jpg";
 import { 
   FileText, 
   TrendingUp, 
@@ -74,17 +73,15 @@ export default function Home() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="relative text-white py-20">
+      <section className="relative bg-gradient-to-br from-primary to-blue-700 text-primary-foreground py-20">
+        <div className="absolute inset-0 bg-gradient-to-br from-primary via-blue-600 to-blue-800 opacity-90"></div>
         <div 
           className="absolute inset-0" 
           style={{
-            backgroundImage: `url(${heroImage})`,
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-            backgroundRepeat: 'no-repeat'
+            backgroundImage: `url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23ffffff" fill-opacity="0.05"><circle cx="30" cy="30" r="1"/></g></svg>')`,
+            backgroundSize: '60px 60px'
           }}
         ></div>
-        <div className="absolute inset-0 bg-gradient-to-br from-primary/80 via-blue-600/75 to-blue-800/80"></div>
         
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
