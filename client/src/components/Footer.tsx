@@ -129,10 +129,10 @@ export default function Footer() {
             <h6 className="font-semibold text-foreground mb-4" data-testid="footer-contact-title">Contact</h6>
             <div className="space-y-2 text-sm text-muted-foreground">
               <p data-testid="footer-address">
-                123 Main Street<br />
-                Hartford, CT 06103
+                452 Jackson Street<br />
+                Willimantic, CT 06226
               </p>
-              <p data-testid="footer-phone">Phone: (860) 555-0123</p>
+              <p data-testid="footer-phone">Phone: (860) 456-1661</p>
               <p data-testid="footer-email">Email: info@sp-financial.com</p>
               <p data-testid="footer-hours">Mon-Fri: 8:00 AM - 6:00 PM</p>
             </div>

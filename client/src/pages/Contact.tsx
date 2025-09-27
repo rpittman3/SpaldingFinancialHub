@@ -219,8 +219,8 @@ export default function Contact() {
                       <div>
                         <p className="font-medium text-foreground">Address</p>
                         <p className="text-muted-foreground">
-                          123 Main Street<br />
-                          Hartford, CT 06103
+                          452 Jackson Street<br />
+                          Willimantic, CT 06226
                         </p>
                       </div>
                     </div>
@@ -231,7 +231,7 @@ export default function Contact() {
                       </div>
                       <div>
                         <p className="font-medium text-foreground">Phone</p>
-                        <p className="text-muted-foreground">(860) 555-0123</p>
+                        <p className="text-muted-foreground">(860) 456-1661</p>
                       </div>
                     </div>
                     
