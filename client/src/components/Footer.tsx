@@ -114,13 +114,6 @@ export default function Footer() {
                   </a>
                 </Link>
               </li>
-              <li>
-                <Link href="/admin">
-                  <a className="text-muted-foreground hover:text-primary transition-colors" data-testid="footer-link-admin">
-                    Admin Dashboard
-                  </a>
-                </Link>
-              </li>
             </ul>
           </div>
           

@@ -9,7 +9,6 @@ import {
   PieChart, 
   Handshake,
   User,
-  Settings,
   CheckCircle
 } from "lucide-react";
 
@@ -222,9 +221,9 @@ export default function Home() {
             </p>
           </div>
           
-          <div className="grid lg:grid-cols-2 gap-12">
+          <div className="flex justify-center">
             {/* Client Portal Features */}
-            <Card className="shadow-lg" data-testid="client-portal-card">
+            <Card className="shadow-lg max-w-lg" data-testid="client-portal-card">
               <CardContent className="p-8">
                 <div className="flex items-center mb-6">
                   <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mr-4">
@@ -253,41 +252,6 @@ export default function Home() {
                 <Link href="/client-portal">
                   <Button className="mt-6 w-full" data-testid="button-client-portal">
                     Access Client Portal
-                  </Button>
-                </Link>
-              </CardContent>
-            </Card>
-
-            {/* Admin Dashboard Features */}
-            <Card className="shadow-lg" data-testid="admin-dashboard-card">
-              <CardContent className="p-8">
-                <div className="flex items-center mb-6">
-                  <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mr-4">
-                    <Settings className="w-6 h-6 text-accent" />
-                  </div>
-                  <h3 className="text-2xl font-semibold text-foreground" data-testid="admin-dashboard-title">Admin Dashboard</h3>
-                </div>
-                <ul className="space-y-4 text-muted-foreground">
-                  <li className="flex items-center" data-testid="admin-feature-1">
-                    <CheckCircle className="w-5 h-5 text-accent mr-3" />
-                    Client deadline management system
-                  </li>
-                  <li className="flex items-center" data-testid="admin-feature-2">
-                    <CheckCircle className="w-5 h-5 text-accent mr-3" />
-                    Resource library organization
-                  </li>
-                  <li className="flex items-center" data-testid="admin-feature-3">
-                    <CheckCircle className="w-5 h-5 text-accent mr-3" />
-                    Document categorization tools
-                  </li>
-                  <li className="flex items-center" data-testid="admin-feature-4">
-                    <CheckCircle className="w-5 h-5 text-accent mr-3" />
-                    Calendar view with deadline tracking
-                  </li>
-                </ul>
-                <Link href="/admin">
-                  <Button className="mt-6 w-full bg-accent text-accent-foreground hover:bg-accent/90" data-testid="button-admin-login">
-                    Admin Login
                   </Button>
                 </Link>
               </CardContent>

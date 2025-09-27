@@ -61,15 +61,6 @@ export default function Navigation() {
           Client Portal
         </a>
       </Link>
-      <Link href="/admin">
-        <a 
-          className={`${isActive("/admin") ? "text-primary" : "text-foreground"} hover:text-primary transition-colors font-medium`}
-          onClick={onClose}
-          data-testid="nav-admin"
-        >
-          Admin
-        </a>
-      </Link>
     </div>
   );
 
@@ -81,7 +72,7 @@ export default function Navigation() {
           <div className="flex items-center space-x-4">
             <span className="flex items-center" data-testid="header-phone">
               <Phone className="w-4 h-4 mr-2" />
-              (860) 555-0123
+              (860) 456-1661
             </span>
             <span className="flex items-center" data-testid="header-email">
               <Mail className="w-4 h-4 mr-2" />
