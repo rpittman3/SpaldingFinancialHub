@@ -68,16 +68,16 @@ export default function AdminNavigation() {
         Resources
       </span>
       <span 
-        className={`${location.includes("messages") ? "text-primary" : "text-foreground"} hover:text-primary transition-colors font-medium cursor-pointer`}
+        className={`${location.includes("contacts") ? "text-primary" : "text-foreground"} hover:text-primary transition-colors font-medium cursor-pointer`}
         onClick={() => {
-          // Scroll to messages tab
-          const messagesTab = document.querySelector('[data-testid="tab-messages"]');
-          if (messagesTab) {
-            (messagesTab as HTMLElement).click();
+          // Scroll to contacts tab
+          const contactsTab = document.querySelector('[data-testid="tab-contacts"]');
+          if (contactsTab) {
+            (contactsTab as HTMLElement).click();
           }
           onClose();
         }}
-        data-testid="nav-messages"
+        data-testid="nav-contacts"
       >
         Messages
       </span>

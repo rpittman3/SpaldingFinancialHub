@@ -59,10 +59,10 @@ export default function AdminFooter() {
                 <span 
                   className="text-muted-foreground hover:text-primary transition-colors cursor-pointer" 
                   onClick={() => {
-                    const messagesTab = document.querySelector('[data-testid="tab-messages"]');
-                    if (messagesTab) (messagesTab as HTMLElement).click();
+                    const contactsTab = document.querySelector('[data-testid="tab-contacts"]');
+                    if (contactsTab) (contactsTab as HTMLElement).click();
                   }}
-                  data-testid="admin-footer-messages"
+                  data-testid="admin-footer-contacts"
                 >
                   View Messages
                 </span>
