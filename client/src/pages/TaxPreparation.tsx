@@ -56,7 +56,7 @@ export default function TaxPreparation() {
                   Get Started Today
                 </Button>
                 <Link href="/contact">
-                  <Button size="lg" variant="outline" className="border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary" data-testid="button-contact">
+                  <Button size="lg" variant="outline" className="border-2 border-white text-white bg-transparent hover:bg-white hover:text-primary" data-testid="button-contact">
                     Contact Us
                   </Button>
                 </Link>

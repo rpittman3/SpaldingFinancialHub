@@ -98,7 +98,7 @@ export default function Home() {
                 Get Free Consultation
               </Button>
               <Link href="/services">
-                <Button size="lg" variant="outline" className="border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary" data-testid="button-services">
+                <Button size="lg" variant="outline" className="border-2 border-white text-white bg-transparent hover:bg-white hover:text-primary" data-testid="button-services">
                   Our Services
                 </Button>
               </Link>
