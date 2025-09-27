@@ -18,6 +18,7 @@ import AdminDashboard from "@/pages/AdminDashboard";
 import ClientPortal from "@/pages/ClientPortal";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import { ScrollToTop } from "@/components/ScrollToTop";
 
 function Router() {
   return (
@@ -43,6 +44,7 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
+        <ScrollToTop />
         <div className="min-h-screen flex flex-col">
           <Navigation />
           <main className="flex-grow">
